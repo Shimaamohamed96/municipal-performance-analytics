@@ -93,6 +93,27 @@ The executive dashboard provides an overview of target
 achievement, monthly performance trends, and quality
 monitoring indicators.
 
+
+## Departmental Reporting Workbooks
+
+The system consists of six specialized Excel reporting workbooks using demonstration data.
+
+| Reporting Module | Analytical Scope | Excel Workbook |
+|---|---|---|
+| Trees & Shrubs | Planting achievements and target performance | [View Workbook](workbooks/Trees_and_Shrubs.xlsx) |
+| Flower Planting | Flower planting performance and monthly trends | [View Workbook](workbooks/Flower_Planting.xlsm) |
+| Green Spaces | Green area development and target achievement | [View Workbook](workbooks/Green_Spaces.xlsm) |
+| Irrigation Networks | Irrigation network coverage and progress | [View Workbook](workbooks/Irrigation_Networks.xlsx) |
+| Community Initiatives | Community engagement and initiative performance | [View Workbook](workbooks/Community_Initiatives.xlsm) |
+| Quality Control | Field inspections, complaints and quality monitoring | [View Workbook](workbooks/Quality_Control.xlsm) |
+
+### How to Explore
+
+Download the selected workbook and open it in Microsoft Excel Desktop for the best experience.
+
+All shared datasets are intended for demonstration purposes.
+
+
 ## Data Confidentiality
 
 This project was developed for a real client. Original client data and confidential operational files are not publicly shared. Portfolio demonstrations use anonymized or synthetic data.
