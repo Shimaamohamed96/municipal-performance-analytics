@@ -85,9 +85,13 @@ The solution was designed to support:
 - Management-level decision support.
 - Reusable monthly reporting workflows.
 
-## Dashboard Preview
+## Executive Dashboard
 
-Dashboard screenshots will be added here after anonymization.
+![Executive Dashboard](Executive_Dashboard.webp)
+
+The executive dashboard provides an overview of target
+achievement, monthly performance trends, and quality
+monitoring indicators.
 
 ## Data Confidentiality
 
