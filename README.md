@@ -85,6 +85,40 @@ The solution was designed to support:
 - Management-level decision support.
 - Reusable monthly reporting workflows.
 
+
+## Departmental Dashboard Gallery
+
+### 1. Trees & Shrubs Dashboard
+![Trees and Shrubs](screenshots/Trees_and_Shrubs.png)
+
+Monitoring planting achievements and target performance.
+
+### 2. Flower Planting Dashboard
+![Flower Planting](screenshots/Flower_Planting.png)
+
+Tracking monthly flower planting achievements.
+
+### 3. Green Spaces Dashboard
+![Green Spaces](screenshots/Green_Spaces.png)
+
+Monitoring green space development and target achievement.
+
+### 4. Irrigation Networks Dashboard
+![Irrigation Networks](screenshots/Irrigation_Networks.png)
+
+Tracking irrigation network coverage and operational progress.
+
+### 5. Community Initiatives Dashboard
+![Community Initiatives](screenshots/Community_Initiatives.png)
+
+Monitoring community engagement and initiative performance.
+
+### 6. Quality Control Dashboard
+![Quality Control](screenshots/Quality_Control.png)
+
+Analyzing field inspections, complaints, observations, and quality indicators.
+
+
 ## Executive Dashboard
 
 ![Executive Dashboard](Executive_Dashboard.webp)
